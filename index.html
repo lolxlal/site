@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabonetes Artesanais</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fef9f6;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #ffd7d7, #ffeecf, #d8f7e6);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      color: #5a4b4b;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .ingredientes, .beneficios, .precos {
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #5c4f4f;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table td, table th {
+      border: 1px solid #e2caca;
+      padding: 12px;
+      text-align: center;
+    }
+
+    table th {
+      background: #ffe3e3;
+    }
+
+    .botones {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      background: #ffa6a6;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff8e8e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ffe8d8;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sabonetes Artesanais Naturais</h1>
+    <p>Produzidos com carinho pelas alunas do <b>2º B do Colégio De Mário</b>.</p>
+    <p>Feitos à mão com ingredientes puros e benefícios incríveis para sua pele.</p>
+  </header>
+
+  <section class="section ingredientes">
+    <h2>Ingredientes Naturais</h2>
+    <div class="grid">
+      <div class="card"><h3>Glicerina Branca e Transparente</h3><p>Base hidratante, delicada e ideal para todos os tipos de pele.</p></div>
+      <div class="card"><h3>Essências Naturais</h3><p>Perfumes suaves, refrescantes e deliciosos.</p></div>
+      <div class="card"><h3>Extrato de Aloe Vera</h3><p>Acalma, regenera, hidrata e ajuda na cicatrização.</p></div>
+      <div class="card"><h3>Lauril 27%</h3><p>Espuma suave e agradável sem agredir a pele.</p></div>
+      <div class="card"><h3>Colorantes</h3><p>Cores pastéis que deixam cada sabonete ainda mais bonito.</p></div>
+    </div>
+  </section>
+
+  <section class="section beneficios">
+    <h2>Sabores e Benefícios</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="maracuja.png" />
+        <h3>Maracujá</h3>
+        <p>Calmante, refrescante, suaviza e relaxa a pele.</p>
+      </div>
+      <div class="card">
+        <img src="melancia.jpg" />
+        <h3>Melancia</h3>
+        <p>Rica em água, hidrata profundamente e revitaliza.</p>
+      </div>
+      <div class="card">
+        <img src="morango.jpg" />
+        <h3>Morango</h3>
+        <p>Antioxidante, ilumina a pele e ajuda na renovação celular.</p>
+      </div>
+      <div class="card">
+        <img src="coco.jpg" />
+        <h3>Coco</h3>
+        <p>Super hidratante, nutritivo e deixa a pele macia e cheirosa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beneficios">
+    <h2>Sabonetes com Sementes Esfoliantes</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">Os sabonetes de <b>melancia</b>, <b>maracujá</b> e <b>morango</b> possuem pequenas sementes naturais que fazem uma esfoliação suave, removendo células mortas e deixando a pele renovada, macia e luminosa.</p>
+  </section>
+
+  <section class="section beneficios">
+    <h2>Por que escolher nossos sabonetes?</h2>
+    <div class="grid">
+      <div class="card"><p>✔ Feitos à mão com muito carinho</p></div>
+      <div class="card"><p>✔ Mais hidratação que sabonetes industrializados</p></div>
+      <div class="card"><p>✔ 100% personalizados e únicos</p></div>
+      <div class="card"><p>✔ Não agridem a pele</p></div>
+      <div class="card"><p>✔ Aromas naturais deliciosos</p></div>
+      <div class="card"><p>✔ Feitos por estudantes dedicadas do 2º B</p></div>
+    </div>
+  </section>
+
+  <section class="section precos">
+    <h2>Tabela de Valores</h2>
+    <table>
+      <tr><th>Peso</th><th>Preço</th></tr>
+      <tr><td>50 g</td><td>R$ 7</td></tr>
+      <tr><td>60 g</td><td>R$ 8</td></tr>
+      <tr><td>70 g</td><td>R$ 9</td></tr>
+      <tr><td>80 g</td><td>R$ 10</td></tr>
+      <tr><td>90 g</td><td>R$ 11</td></tr>
+    </table>
+
+    <h3 style="text-align:center; margin-top:30px; color:#e05b5b;">🌟 OFERTA ESPECIAL 🌟</h3>
+    <p style="text-align:center; font-size:1.2rem;">1 sabonete de <b>50 g</b> + 1 sabonete de <b>80 g</b> por apenas <b>R$ 15</b>!</p>
+  </section>
+
+  <footer>
+    <p>Produzido com amor pelas alunas do 2º B ✿</p>
+  </footer>
+</body>
+</html>
